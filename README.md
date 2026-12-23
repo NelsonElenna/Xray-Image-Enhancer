@@ -21,4 +21,4 @@ This is a learning project, not a diagnostic tool. Enhancement can exaggerate no
 
 ## Image source
 
-Add the source and licence of any image you show here.
+Image: "Own work" by Stillwaterising, https://commons.wikimedia.org/wiki/User:Stillwaterising, licensed under [https://www.wikidata.org/wiki/Special:EntityPage/Q6938433].
