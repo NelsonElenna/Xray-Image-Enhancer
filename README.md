@@ -21,4 +21,4 @@ This is a learning project, not a diagnostic tool. Enhancement can exaggerate no
 
 ## Image source
 
-Image: "Own work" by Stillwaterising, https://commons.wikimedia.org/wiki/User:Stillwaterising, licensed under [https://www.wikidata.org/wiki/Special:EntityPage/Q6938433].
+Image: "Chest Xray PA 3-8-2010" by Stillwaterising, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chest_Xray_PA_3-8-2010.png), CC0.
